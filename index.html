@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Formulario de inscripcion</h1>
+        <p>Inscribete a nuestro curso para aprender mas sobre lo que quieras de programación.</p>
+        <form id="formulario">
+            <div class="grupo">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre">
+                <small class="error" id="errorNombre"></small>
+            </div>
+            <div class="grupo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="example@gmail.com">
+                <small class="error" id="errorCorreo"></small>
+            </div>
+            <div class="grupo">
+                <label for="edad">Edad</label>
+                <input type="number" id="edad" name="edad" placeholder="Ingresa tu edad">
+                <small class="error" id="errorEdad"></small>
+            </div>
+            <div class="grupo">
+                <label for="curso">Curso de interés</label>
+                <select id="curso" name="curso">
+                    <option value="">Selecciona una opción</option>
+                    <option value="1">Programación</option>
+                    <option value="2">Diseño web</option>
+                    <option value="3">Base de datos</option>
+                </select>
+                <small class="error" id="errorCurso"></small>
+            </div>
+            <div class="grupo">
+                <label for="inspiracion">Motivo de inspiración</label>
+                <textarea id="inspiracion" name="inspiracion" placeholder="Cuál es tu motivo"></textarea>
+                <small class="error" id="errorInspiracion"></small>
+            </div>
+            <div class="grupo-checkbox">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="terminos">
+                    <span>Acepto los términos y condiciones</span>
+                </label>
+                <small class="error" id="errorTerminos"></small>
+            </div>
+            <button type="submit">Enviar</button>
+            <p id="mensajeExito"></p>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
